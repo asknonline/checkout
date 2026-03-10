@@ -1,0 +1,10 @@
+package com.checkout.payment.gateway.adapter.out.bank.dto;
+
+import com.fasterxml.jackson.annotation.JsonProperty;
+
+public record BankPaymentRequestDto(
+    @JsonProperty("card_number") String cardNumber,
+    @JsonProperty("expiry_date") String expiryDate,
+    String currency,
+    int amount,
+    String cvv) {}
